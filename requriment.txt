@@ -1,0 +1,6 @@
+#!pip install torch torchaudio fasttext numpy librosa noisereduce pydub deep-translator
+
+
+# pip install -U openai-whisper
+
+# pip install torch torchaudio fasttext numpy librosa noisereduce pydub deep-translator

@@ -1,0 +1,19 @@
+# run this file in google_colab_notebook
+#output
+# [
+#     {
+#         "audio 1": [
+#             {
+#                 "english": [
+#                     "Mujhe bartan karwane hain. Aap ko khana banwana hain? Aap ke yahan rehne ki jagay hain? Main aap ke yahan khana bana dungi. Mere paas samay nahin hain. Main apne pati se baat karke bataungi. Kitne paise mahina denge?"
+#                 ],
+#                 "marathi": [
+#                     "मुजे बर्टन कर्वाने हैन. आप को खाना बनवाना हैन? आप के यहान रेहने की जगाय? मुख्य आप के यहान खाना बाना डंगी. मेरे पास सामय नाहिन हैन. मुख्य आपने पाटी से बाट कार्के बटौंगी. किटने पैसे माहिना डेंगे?"
+#                 ],
+#                 "hindi": [
+#                     "मुजे बार्टन कर्वेन हैन। AAP KO KHANA BANWANA HAIN? Aap ke yahan rehne ka jagay Hain? मुख्य aap ke yahan khana bana dungi। मेरे पास समाय नाहिन है। मुख्य एपने पाटी सी बाट करके बटुंगी। किटने पैस महिना डेनगे?"
+#                 ]
+#             }
+#         ]
+#     }
+# ]
